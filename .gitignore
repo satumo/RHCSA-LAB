@@ -1,0 +1,23 @@
+# Virtual machine disks and ISOs
+*.iso
+*.qcow2
+*.vdi
+*.vmdk
+*.img
+
+# Temporary and editor files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archives and logs
+*.tar.gz
+*.zip
+*.log
+
+# Sensitive keys or credentials
+*.pem
+*.key
+id_rsa*
+id_ed25519*
